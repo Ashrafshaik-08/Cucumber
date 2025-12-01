@@ -2,26 +2,44 @@
 <testng-results ignored="0" total="0" passed="0" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-22T15:52:27 IST" name="Default suite" finished-at="2025-11-22T15:52:28 IST" duration-ms="478">
+  <suite started-at="2025-11-22T16:09:32 IST" name="Default suite" finished-at="2025-11-22T16:09:33 IST" duration-ms="833">
     <groups>
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.AdminLogin@2118cddf]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.AddingEmp@6a03bcb1]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.AdminLogin@68567e20]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2025-11-22T15:52:27 IST" name="Default test" finished-at="2025-11-22T15:52:28 IST" duration-ms="478">
-      <class name="testRunner.AdminLogin">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.AdminLogin@2118cddf]" started-at="2025-11-22T15:52:27 IST" name="setUpClass" finished-at="2025-11-22T15:52:28 IST" duration-ms="377" status="PASS">
+    <test started-at="2025-11-22T16:09:32 IST" name="Default test" finished-at="2025-11-22T16:09:33 IST" duration-ms="833">
+      <class name="testRunner.AddingEmp">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.AddingEmp@6a03bcb1]" started-at="2025-11-22T16:09:32 IST" name="setUpClass" finished-at="2025-11-22T16:09:33 IST" duration-ms="631" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@1d483de4]]>
+                <![CDATA[org.testng.TestRunner@df6620a]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.AdminLogin@2118cddf]" started-at="2025-11-22T15:52:28 IST" name="tearDownClass" finished-at="2025-11-22T15:52:28 IST" duration-ms="8" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.AddingEmp@6a03bcb1]" started-at="2025-11-22T16:09:33 IST" name="tearDownClass" finished-at="2025-11-22T16:09:33 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testRunner.AddingEmp -->
+      <class name="testRunner.AdminLogin">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.AdminLogin@68567e20]" started-at="2025-11-22T16:09:33 IST" name="setUpClass" finished-at="2025-11-22T16:09:33 IST" duration-ms="29" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@df6620a]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.AdminLogin@68567e20]" started-at="2025-11-22T16:09:33 IST" name="tearDownClass" finished-at="2025-11-22T16:09:33 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
